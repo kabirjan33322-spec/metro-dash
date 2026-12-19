@@ -1,0 +1,6 @@
+{
+  "name": "Metro Dash",
+  "description": "High-speed 3D endless subway runner with trains, ramps, power-ups, hoverboards, and procedural sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
